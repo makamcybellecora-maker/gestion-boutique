@@ -1,0 +1,1096 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EasyCommerce | Dashboard</title>
+
+    <!-- Connexion du fichier CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">E</div>
+            <div>
+                <h2>EasyCommerce</h2>
+                <small>Business Management</small>
+            </div>
+        </div>
+
+        <div class="sidebar-label">MENU PRINCIPAL</div>
+
+        <nav class="navigation">
+            <a href="#" class="nav-link active">
+                <span class="nav-icon">▦</span>
+                <span>Tableau de bord</span>
+            </a>
+
+           <a href="#" class="nav-link">
+    <span class="nav-icon">▣</span>
+    <span>Produits</span>
+</a>
+
+            <a href="#" class="nav-link">
+                <span class="nav-icon">▤</span>
+                <span>Catégories</span>
+            </a>
+
+            <a href="#" class="nav-link">
+                <span class="nav-icon">♙</span>
+                <span>Clients</span>
+            </a>
+
+            <a href="#" class="nav-link">
+                <span class="nav-icon">▥</span>
+                <span>Fournisseurs</span>
+            </a>
+
+            <a href="#" class="nav-link">
+                <span class="nav-icon">🛒</span>
+                <span>Ventes</span>
+            </a>
+
+            <a href="#" class="nav-link">
+                <span class="nav-icon">▧</span>
+                <span>Achats</span>
+            </a>
+
+            <a href="#" class="nav-link">
+                <span class="nav-icon">▦</span>
+                <span>Stocks</span>
+            </a>
+
+            <a href="#" class="nav-link">
+                <span class="nav-icon">◈</span>
+                <span>Trésorerie</span>
+            </a>
+
+            <a href="#" class="nav-link">
+                <span class="nav-icon">♙</span>
+                <span>Employés</span>
+            </a>
+
+            <a href="#" class="nav-link">
+                <span class="nav-icon">▥</span>
+                <span>Rapports</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-label settings-label">CONFIGURATION</div>
+
+        <nav class="navigation">
+            <a href="#" class="nav-link">
+                <span class="nav-icon">⚙</span>
+                <span>Paramètres</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="help-card">
+                <div class="help-icon">?</div>
+                <strong>Besoin d'aide ?</strong>
+                <p>Consultez votre espace d'assistance.</p>
+            </div>
+
+            <div class="sidebar-footer">
+                <div class="footer-logo">E</div>
+                <div>
+                    <strong>EasyCommerce</strong>
+                    
+                </div>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div class="topbar-left">
+                <button class="menu-toggle" id="menuToggle">☰</button>
+
+                <div>
+                    <h1>Tableau de bord</h1>
+                    <p>Bienvenue sur votre espace de gestion.</p>
+                </div>
+            </div>
+
+            <div class="topbar-right">
+
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input type="search" placeholder="Rechercher...">
+                    
+                </div>
+
+                <button class="notification">
+                    
+                    <span></span>
+                </button>
+
+                <div class="profile">
+                    <div class="avatar">A</div>
+                    <div class="profile-text">
+                        <strong>Administrateur</strong>
+                        <small>Super Admin</small>
+                    </div>
+                    <span class="profile-arrow">⌄</span>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- DASHBOARD -->
+        <section class="dashboard">
+
+            <div class="welcome-section">
+                <div>
+                    <span class="welcome-tag">ESPACE ADMINISTRATION</span>
+                    <h2>Bonjour, Administrateur 👋</h2>
+                    <p>Voici un aperçu de l'activité de votre boutique.</p>
+                </div>
+
+                <div class="date-display">
+                    <span>▣</span>
+                    <span id="currentDate">Aujourd'hui</span>
+                </div>
+            </div>
+
+
+            <!-- STATISTICS -->
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon icon-blue">▣</div>
+                        <span class="stat-label">Produits</span>
+                    </div>
+
+                    <h2 id="totalProduits">0</h2>
+                    <p class="stat-description">Produits enregistrés</p>
+                    <div class="stat-footer">
+                        <span class="stat-dot blue-dot"></span>
+                        Catalogue de la boutique
+                    </div>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon icon-green">↗</div>
+                        <span class="stat-label">Ventes</span>
+                    </div>
+
+                    <h2 id="totalVentes">0</h2>
+                    <p class="stat-description">Transactions réalisées</p>
+                    <div class="stat-footer">
+                        <span class="stat-dot green-dot"></span>
+                        Activité commerciale
+                    </div>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon icon-orange">♙</div>
+                        <span class="stat-label">Clients</span>
+                    </div>
+
+                    <h2 id="totalClients">0</h2>
+                    <p class="stat-description">Clients enregistrés</p>
+                    <div class="stat-footer">
+                        <span class="stat-dot orange-dot"></span>
+                        Base clientèle
+                    </div>
+                </div>
+
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon icon-purple">◈</div>
+                        <span class="stat-label">Chiffre d'affaires</span>
+                    </div>
+
+                    <h2 id="chiffreAffaires">0 FCFA</h2>
+                    <p class="stat-description">Montant total des ventes</p>
+                    <div class="stat-footer">
+                        <span class="stat-dot purple-dot"></span>
+                        Recettes commerciales
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- CHART AND ALERTS -->
+            <div class="middle-grid">
+
+                <div class="content-card chart-card">
+
+                    <div class="card-heading">
+                        <div>
+                            <h3>Évolution des ventes</h3>
+                            <p>Suivi des ventes sur les 7 derniers jours</p>
+                        </div>
+
+                        <span class="chart-badge">Cette semaine</span>
+                    </div>
+
+                    <div class="chart-summary">
+                        <h2 id="weeklyRevenue">0 FCFA</h2>
+                        <span>Chiffre d'affaires de la semaine</span>
+                    </div>
+
+                    <div class="chart-area">
+                        <div class="chart-y-axis">
+                            <span>100%</span>
+                            <span>75%</span>
+                            <span>50%</span>
+                            <span>25%</span>
+                            <span>0%</span>
+                        </div>
+
+                        <div class="chart-bars" id="chartBars">
+                            <div class="chart-bar-item">
+                                <div class="bar-track"><div class="bar" style="height:0%"></div></div>
+                                <small>Lun.</small>
+                            </div>
+                            <div class="chart-bar-item">
+                                <div class="bar-track"><div class="bar" style="height:0%"></div></div>
+                                <small>Mar.</small>
+                            </div>
+                            <div class="chart-bar-item">
+                                <div class="bar-track"><div class="bar" style="height:0%"></div></div>
+                                <small>Mer.</small>
+                            </div>
+                            <div class="chart-bar-item">
+                                <div class="bar-track"><div class="bar" style="height:0%"></div></div>
+                                <small>Jeu.</small>
+                            </div>
+                            <div class="chart-bar-item">
+                                <div class="bar-track"><div class="bar" style="height:0%"></div></div>
+                                <small>Ven.</small>
+                            </div>
+                            <div class="chart-bar-item">
+                                <div class="bar-track"><div class="bar" style="height:0%"></div></div>
+                                <small>Sam.</small>
+                            </div>
+                            <div class="chart-bar-item">
+                                <div class="bar-track"><div class="bar" style="height:0%"></div></div>
+                                <small>Dim.</small>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="content-card alert-card">
+
+                    <div class="card-heading">
+                        <div>
+                            <h3>Alertes de stock</h3>
+                            <p>État des produits disponibles</p>
+                        </div>
+
+                        <span class="alert-icon">!</span>
+                    </div>
+
+                    <div id="stockAlerts" class="alert-content">
+                        <div class="empty-alert">
+                            <div>✓</div>
+                            <strong>Aucune alerte</strong>
+                            <p>Les alertes de stock apparaîtront ici.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RECENT SALES -->
+            <div class="content-card recent-sales">
+
+                <div class="card-heading">
+                    <div>
+                        <h3>Dernières ventes</h3>
+                        <p>Consultez les transactions récentes de la boutique.</p>
+                    </div>
+
+                    <button class="view-all">Voir tout →</button>
+                </div>
+
+                <div class="table-wrapper">
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>RÉFÉRENCE</th>
+                                <th>CLIENT</th>
+                                <th>DATE</th>
+                                <th>MONTANT</th>
+                                <th>STATUT</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="listeVentes">
+                            <tr>
+                                <td colspan="5" class="empty-table">
+                                    Aucune vente enregistrée pour le moment.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                </div>
+
+            </div>
+
+            <footer class="page-footer">
+                © 2026 EasyCommerce. Tous droits réservés.
+                <span>Gestion commerciale simplifiée.</span>
+            </footer>
+
+        </section>
+<!-- PAGE PRODUITS -->
+<section class="dashboard" id="pageProduits" style="display: none;">
+
+    <div class="welcome-section">
+        <div>
+            <span class="welcome-tag">GESTION COMMERCIALE</span>
+            <h2>Gestion des produits</h2>
+            <p>Ajoutez et gérez les produits de votre boutique.</p>
+        </div>
+    </div>
+
+    <div class="content-card produits-card">
+
+        <div class="card-heading">
+            <div>
+                <h3>Ajouter un produit</h3>
+                <p>Remplissez les informations du produit.</p>
+            </div>
+        </div>
+
+        <form id="formProduit" class="produit-form">
+
+            <input type="hidden" id="produitId">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label>Nom du produit</label>
+                    <input type="text" id="nomProduit"
+                        placeholder="Ex : Ordinateur HP" required>
+                </div>
+
+               <div class="form-group">
+    <label>Catégorie</label>
+    <select id="categorieProduit" required>
+        <option value="">Choisir une catégorie</option>
+    </select>
+</div>
+
+                <div class="form-group">
+                    <label>Référence</label>
+                    <input type="text" id="referenceProduit"
+                        placeholder="Ex : PRD001">
+                </div>
+
+                <div class="form-group">
+                    <label>Prix d'achat (FCFA)</label>
+                    <input type="number" id="prixAchatProduit"
+                        min="0" placeholder="0" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Prix de vente (FCFA)</label>
+                    <input type="number" id="prixVenteProduit"
+                        min="0" placeholder="0" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Quantité en stock</label>
+                    <input type="number" id="quantiteProduit"
+                        min="0" placeholder="0" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Stock minimum</label>
+                    <input type="number" id="stockMinimumProduit"
+                        min="0" placeholder="5" required>
+                </div>
+
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn-primary" id="btnEnregistrer">
+                    Enregistrer le produit
+                </button>
+
+                <button type="reset" class="btn-secondary" id="btnAnnuler">
+                    Annuler
+                </button>
+            </div>
+
+        </form>
+
+    </div>
+
+    <div class="content-card produits-card">
+
+        <div class="card-heading">
+            <div>
+                <h3>Liste des produits</h3>
+                <p>Retrouvez tous les produits enregistrés.</p>
+            </div>
+
+            <input type="search" id="rechercheProduit"
+                class="search-product"
+                placeholder="Rechercher un produit...">
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>PRODUIT</th>
+                        <th>CATÉGORIE</th>
+                        <th>RÉFÉRENCE</th>
+                        <th>PRIX D'ACHAT</th>
+                        <th>PRIX DE VENTE</th>
+                        <th>QUANTITÉ</th>
+                        <th>ACTIONS</th>
+                    </tr>
+                </thead>
+
+                <tbody id="listeProduits">
+                    <tr>
+                        <td colspan="7" class="empty-table">
+                            Aucun produit enregistré.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+</section>
+<!-- PAGE CATÉGORIES -->
+<section class="dashboard" id="pageCategories" style="display: none;">
+
+    <div class="welcome-section">
+        <div>
+            <span class="welcome-tag">GESTION COMMERCIALE</span>
+            <h2>Gestion des catégories</h2>
+            <p>Organisez vos produits en différentes catégories.</p>
+        </div>
+    </div>
+
+    <!-- FORMULAIRE CATÉGORIE -->
+    <div class="content-card produits-card">
+
+        <div class="card-heading">
+            <div>
+                <h3>Ajouter une catégorie</h3>
+                <p>Enregistrez une nouvelle catégorie de produits.</p>
+            </div>
+        </div>
+
+        <form id="formCategorie" class="produit-form">
+
+            <input type="hidden" id="categorieId">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label>Nom de la catégorie</label>
+                    <input type="text" id="nomCategorie"
+                        placeholder="Ex : Informatique" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Description</label>
+                    <input type="text" id="descriptionCategorie"
+                        placeholder="Ex : Ordinateurs et accessoires">
+                </div>
+
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn-primary"
+                    id="btnEnregistrerCategorie">
+                    Enregistrer la catégorie
+                </button>
+
+                <button type="reset" class="btn-secondary"
+                    id="btnAnnulerCategorie">
+                    Annuler
+                </button>
+            </div>
+
+        </form>
+
+    </div>
+
+    <!-- LISTE DES CATÉGORIES -->
+    <div class="content-card produits-card">
+
+        <div class="card-heading">
+            <div>
+                <h3>Liste des catégories</h3>
+                <p>Retrouvez les catégories enregistrées.</p>
+            </div>
+
+            <input type="search" id="rechercheCategorie"
+                class="search-product"
+                placeholder="Rechercher une catégorie...">
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>NOM DE LA CATÉGORIE</th>
+                        <th>DESCRIPTION</th>
+                        <th>ACTIONS</th>
+                    </tr>
+                </thead>
+
+                <tbody id="listeCategories">
+                    <tr>
+                        <td colspan="3" class="empty-table">
+                            Aucune catégorie enregistrée.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PAGE ACHATS -->
+<section class="dashboard" id="pageAchats" style="display: none;">
+
+    <div class="welcome-section">
+        <div>
+            <span class="welcome-tag">GESTION COMMERCIALE</span>
+            <h2>Gestion des achats</h2>
+            <p>Enregistrez et suivez les achats de votre boutique.</p>
+        </div>
+    </div>
+
+    <!-- FORMULAIRE ACHAT -->
+    <div class="content-card produits-card">
+
+        <div class="card-heading">
+            <div>
+                <h3>Enregistrer un nouvel achat</h3>
+                <p>Renseignez les informations de votre achat.</p>
+            </div>
+        </div>
+
+        <form id="formAchat" class="produit-form">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label>Fournisseur</label>
+                    <input type="text" id="fournisseurAchat"
+                        placeholder="Nom du fournisseur" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Date de l'achat</label>
+                    <input type="date" id="dateAchat" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Produit</label>
+                    <select id="produitAchat" required>
+                        <option value="">Choisir un produit</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Quantité achetée</label>
+                    <input type="number" id="quantiteAchat"
+                        min="1" placeholder="0" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Prix d'achat unitaire (FCFA)</label>
+                    <input type="number" id="prixUnitaireAchat"
+                        min="0" placeholder="0" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Montant total (FCFA)</label>
+                    <input type="text" id="montantTotalAchat"
+                        value="0 FCFA" readonly>
+                </div>
+
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn-primary">
+                    Enregistrer l'achat
+                </button>
+
+                <button type="reset" class="btn-secondary"
+                    id="btnAnnulerAchat">
+                    Annuler
+                </button>
+            </div>
+
+        </form>
+
+    </div>
+
+    <!-- HISTORIQUE DES ACHATS -->
+    <div class="content-card produits-card">
+
+        <div class="card-heading">
+            <div>
+                <h3>Historique des achats</h3>
+                <p>Retrouvez les achats enregistrés dans votre boutique.</p>
+            </div>
+
+            <input type="search" id="rechercheAchat"
+                class="search-product"
+                placeholder="Rechercher un achat...">
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>RÉFÉRENCE</th>
+                        <th>FOURNISSEUR</th>
+                        <th>PRODUIT</th>
+                        <th>QUANTITÉ</th>
+                        <th>DATE</th>
+                        <th>MONTANT TOTAL</th>
+                    </tr>
+                </thead>
+
+                <tbody id="listeAchats">
+                    <tr>
+                        <td colspan="6" class="empty-table">
+                            Aucun achat enregistré.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+</section>
+<!-- FIN PAGE ACHATS -->
+ <!-- PAGE CLIENTS -->
+<section class="dashboard" id="pageClients" style="display: none;">
+
+    <div class="welcome-section">
+        <div>
+            <span class="welcome-tag">GESTION COMMERCIALE</span>
+            <h2>Gestion des clients</h2>
+            <p>Enregistrez et retrouvez les informations de vos clients.</p>
+        </div>
+    </div>
+
+    <div class="content-card produits-card">
+        <div class="card-heading">
+            <div>
+                <h3>Ajouter un client</h3>
+                <p>Renseignez les coordonnées du client.</p>
+            </div>
+        </div>
+
+        <form id="formClient" class="produit-form">
+            <input type="hidden" id="clientId">
+
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="nomClient">Nom complet</label>
+                    <input type="text" id="nomClient"
+                           placeholder="Ex : Awa Traoré" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telephoneClient">Téléphone</label>
+                    <input type="tel" id="telephoneClient"
+                           placeholder="Ex : 70 00 00 00" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="emailClient">Adresse e-mail</label>
+                    <input type="email" id="emailClient"
+                           placeholder="Ex : awa@email.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="adresseClient">Adresse</label>
+                    <input type="text" id="adresseClient"
+                           placeholder="Ex : Bamako, Mali">
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn-primary">
+                    Enregistrer le client
+                </button>
+                <button type="reset" class="btn-secondary" id="btnAnnulerClient">
+                    Annuler
+                </button>
+            </div>
+        </form>
+    </div>
+
+    <div class="content-card produits-card">
+        <div class="card-heading">
+            <div>
+                <h3>Liste des clients</h3>
+                <p>Retrouvez les clients enregistrés.</p>
+            </div>
+
+            <input type="search" id="rechercheClient"
+                   class="search-product"
+                   placeholder="Rechercher un client...">
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>NOM</th>
+                        <th>TÉLÉPHONE</th>
+                        <th>E-MAIL</th>
+                        <th>ADRESSE</th>
+                        <th>ACTIONS</th>
+                    </tr>
+                </thead>
+
+                <tbody id="listeClients">
+                    <tr>
+                        <td colspan="5" class="empty-table">
+                            Aucun client enregistré.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</section>
+<!-- PAGE FOURNISSEURS -->
+<section class="dashboard" id="pageFournisseurs" style="display: none;">
+
+    <div class="welcome-section">
+        <div>
+            <span class="welcome-tag">GESTION COMMERCIALE</span>
+            <h2>Gestion des fournisseurs</h2>
+            <p>Enregistrez et gérez les fournisseurs de votre boutique.</p>
+        </div>
+    </div>
+
+    <div class="content-card produits-card">
+        <div class="card-heading">
+            <div>
+                <h3>Ajouter un fournisseur</h3>
+                <p>Renseignez les coordonnées du fournisseur.</p>
+            </div>
+        </div>
+
+        <form id="formFournisseur" class="produit-form">
+            <input type="hidden" id="fournisseurId">
+
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="nomFournisseur">Nom du fournisseur / entreprise</label>
+                    <input type="text" id="nomFournisseur"
+                           placeholder="Ex : Société ABC" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telephoneFournisseur">Téléphone</label>
+                    <input type="tel" id="telephoneFournisseur"
+                           placeholder="Ex : 70 00 00 00" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="emailFournisseur">Adresse e-mail</label>
+                    <input type="email" id="emailFournisseur"
+                           placeholder="Ex : contact@entreprise.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="adresseFournisseur">Adresse</label>
+                    <input type="text" id="adresseFournisseur"
+                           placeholder="Ex : Bamako, Mali">
+                </div>
+
+                <div class="form-group">
+                    <label for="produitsFournisseur">Produits fournis</label>
+                    <input type="text" id="produitsFournisseur"
+                           placeholder="Ex : boissons, accessoires">
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn-primary" id="btnEnregistrerFournisseur">
+                    Enregistrer le fournisseur
+                </button>
+                <button type="reset" class="btn-secondary" id="btnAnnulerFournisseur">
+                    Annuler
+                </button>
+            </div>
+        </form>
+    </div>
+
+    <div class="content-card produits-card">
+        <div class="card-heading">
+            <div>
+                <h3>Liste des fournisseurs</h3>
+                <p>Retrouvez les fournisseurs enregistrés.</p>
+            </div>
+
+            <input type="search" id="rechercheFournisseur"
+                   class="search-product"
+                   placeholder="Rechercher un fournisseur...">
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>NOM / ENTREPRISE</th>
+                        <th>TÉLÉPHONE</th>
+                        <th>E-MAIL</th>
+                        <th>ADRESSE</th>
+                        <th>PRODUITS FOURNIS</th>
+                        <th>ACTIONS</th>
+                    </tr>
+                </thead>
+
+                <tbody id="listeFournisseurs">
+                    <tr>
+                        <td colspan="6" class="empty-table">
+                            Aucun fournisseur enregistré.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</section>
+<!-- FIN PAGE FOURNISSEURS -->
+
+<!-- PAGE VENTES -->
+<section class="dashboard" id="pageVentes" style="display: none;">
+
+    <div class="welcome-section">
+        <div>
+            <span class="welcome-tag">GESTION COMMERCIALE</span>
+            <h2>Gestion des ventes</h2>
+            <p>Enregistrez les ventes et suivez les transactions de votre boutique.</p>
+        </div>
+    </div>
+
+    <!-- NOUVELLE VENTE -->
+    <div class="content-card produits-card">
+
+        <div class="card-heading">
+            <div>
+                <h3>Enregistrer une nouvelle vente</h3>
+                <p>Sélectionnez les produits et renseignez les informations de la vente.</p>
+            </div>
+        </div>
+
+        <form id="formVente" class="produit-form">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="clientVente">Client</label>
+                    <select id="clientVente">
+                        <option value="">Client divers</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="dateVente">Date de la vente</label>
+                    <input type="date" id="dateVente" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="produitVente">Produit</label>
+                    <select id="produitVente" required>
+                        <option value="">Choisir un produit</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="quantiteVente">Quantité</label>
+                    <input type="number" id="quantiteVente"
+                           min="1" value="1" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="prixVenteUnitaire">Prix unitaire (FCFA)</label>
+                    <input type="number" id="prixVenteUnitaire"
+                           min="0" placeholder="0" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="montantVenteProduit">Montant du produit</label>
+                    <input type="text" id="montantVenteProduit"
+                           value="0 FCFA" readonly>
+                </div>
+
+            </div>
+
+            <div class="form-actions">
+                <button type="button" class="btn-primary" id="btnAjouterPanier">
+                    Ajouter au panier
+                </button>
+            </div>
+
+            <!-- PANIER -->
+            <div class="card-heading">
+                <div>
+                    <h3>Panier de vente</h3>
+                    <p>Vérifiez les produits avant de confirmer la vente.</p>
+                </div>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>PRODUIT</th>
+                            <th>PRIX UNITAIRE</th>
+                            <th>QUANTITÉ</th>
+                            <th>SOUS-TOTAL</th>
+                            <th>ACTIONS</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="listePanierVente">
+                        <tr>
+                            <td colspan="5" class="empty-table">
+                                Aucun produit dans le panier.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="form-grid" style="margin-top: 20px;">
+
+                <div class="form-group">
+                    <label for="montantTotalVente">Montant total</label>
+                    <input type="text" id="montantTotalVente"
+                           value="0 FCFA" readonly>
+                </div>
+
+                <div class="form-group">
+                    <label for="modePaiementVente">Mode de paiement</label>
+                    <select id="modePaiementVente" required>
+                        <option value="">Choisir un mode de paiement</option>
+                        <option value="Espèces">Espèces</option>
+                        <option value="Mobile Money">Mobile Money</option>
+                        <option value="Carte bancaire">Carte bancaire</option>
+                        <option value="Crédit">Crédit</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn-primary">
+                    Enregistrer la vente
+                </button>
+
+                <button type="reset" class="btn-secondary" id="btnAnnulerVente">
+                    Annuler
+                </button>
+            </div>
+
+        </form>
+
+    </div>
+
+    <!-- HISTORIQUE DES VENTES -->
+    <div class="content-card produits-card">
+
+        <div class="card-heading">
+            <div>
+                <h3>Historique des ventes</h3>
+                <p>Retrouvez les transactions enregistrées dans votre boutique.</p>
+            </div>
+
+            <input type="search" id="rechercheVente"
+                   class="search-product"
+                   placeholder="Rechercher une vente...">
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>RÉFÉRENCE</th>
+                        <th>CLIENT</th>
+                        <th>DATE</th>
+                        <th>MONTANT TOTAL</th>
+                        <th>PAIEMENT</th>
+                        <th>STATUT</th>
+                    </tr>
+                </thead>
+
+                <tbody id="historiqueVentes">
+                    <tr>
+                        <td colspan="6" class="empty-table">
+                            Aucune vente enregistrée.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+</section>
+<!-- FIN PAGE VENTES -->
+
+
+    </main>
+
+</div>
+
+
+<script src="../js/app.js"></script>
+</body>
+</html>
+
